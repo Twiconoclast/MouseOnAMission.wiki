@@ -6,8 +6,6 @@ Background and Overview
 
 Functionality & MVP
 
-Wireframes
-
 Architecture and Technologies
 
 Implementation Timeline
