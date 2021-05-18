@@ -4,7 +4,7 @@ Work on the proposal and learn what needs to be learned. Get rudimentary backgro
 
 Day 2:
 
-Create characters and get them moving correctly on the screen. Get inventory on screen.
+Create characters and get them moving correctly on the screen.
 
 Day 3:
 
