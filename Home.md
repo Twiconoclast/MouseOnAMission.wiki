@@ -1,6 +1,6 @@
 Welcome to the MouseOnAMission wiki!
 
-Link
+[Link](https://twiconoclast.github.io/MouseOnAMission/)
 
 Background and Overview
 
